@@ -1,0 +1,12 @@
+{
+  "name": "مساعد الإدارة المدرسية الذكي",
+  "description": "وكيل ذكاء اصطناعي شامل لإدارة المدارس، يتضمن تنظيم الجداول، توليد النماذج الإدارية بالأوامر الصوتية، وإدارة الاجتماعات والمهام اليومية.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "AI Agent",
+    "Voice Recognition",
+    "Document Generation"
+  ]
+}
